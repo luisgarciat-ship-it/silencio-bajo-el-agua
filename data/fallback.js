@@ -20,7 +20,8 @@ window.SILENCIO_DATA={
     },
     "calamar": {
       "date": "2026-12-08",
-      "status": "ok"
+      "status": "error",
+      "message": "No validated report; retained last available data"
     },
     "tiburon": {
       "date": "2026-12-07",
