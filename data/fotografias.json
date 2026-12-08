@@ -1,0 +1,73 @@
+[
+  {
+    "especie": "Arrastrero recogiendo redes",
+    "autor": "Robert K. Brigham / NOAA",
+    "licencia": "Dominio público (EE. UU.)",
+    "fecha": "1968",
+    "grupo": "anchoveta",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Trawer_Hauling_Nets.jpg",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Trawer_Hauling_Nets.jpg",
+    "local": "data/fotos/doc5.jpg"
+  },
+  {
+    "especie": "Red de arrastre antes de descargar peces",
+    "autor": "Captain Robert A. Pawlowski / NOAA",
+    "licencia": "Dominio público",
+    "fecha": "1980",
+    "grupo": "anchoveta",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Fish_on_Trawler.jpg",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Fish_on_Trawler.jpg",
+    "local": "data/fotos/anchoveta.jpg"
+  },
+  {
+    "especie": "Decomiso de aletas de tiburón",
+    "autor": "USFWS",
+    "licencia": "Dominio público (EE. UU.)",
+    "fecha": "2017",
+    "grupo": "tiburon",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Shark_Fin_Seizure_-_USFWS_Office_of_Law_Enforcement_%2832503133874%29.jpg",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/d/df/Shark_Fin_Seizure_-_USFWS_Office_of_Law_Enforcement_%2832503133874%29.jpg",
+    "local": "data/fotos/doc6.jpg",
+    "alternativa": "https://live.staticflickr.com/3781/32503133874_3cf90b32c4_o.jpg"
+  },
+  {
+    "especie": "Ballena muerta en estación ballenera, Alaska",
+    "autor": "John Nathan Cobb",
+    "licencia": "Dominio público",
+    "fecha": "ca. 1915",
+    "grupo": "ballena",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Group_of_men_posed_with_dead_whale_at_a_whaling_station%2C_Akutan%2C_Alaska%2C_ca_1915_%28COBB_49%29.jpeg",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Group_of_men_posed_with_dead_whale_at_a_whaling_station%2C_Akutan%2C_Alaska%2C_ca_1915_%28COBB_49%29.jpeg",
+    "local": "data/fotos/ballena.jpg"
+  },
+  {
+    "especie": "Fardos de aletas de tiburón incautadas",
+    "autor": "U.S. Coast Guard",
+    "licencia": "Dominio público (EE. UU.)",
+    "fecha": "2002",
+    "grupo": "tiburon",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Shark_fins_confiscated_from_King_Diamond_II.jpg",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/0/05/Shark_fins_confiscated_from_King_Diamond_II.jpg",
+    "local": "data/fotos/doc7.jpg"
+  },
+  {
+    "especie": "Aletas de tiburón confiscadas",
+    "autor": "NOAA",
+    "licencia": "Dominio público",
+    "fecha": "Fecha no determinada",
+    "grupo": "tiburon",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Shark_fins.jpg",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/4/48/Shark_fins.jpg",
+    "local": "data/fotos/tiburon.jpg"
+  },
+  {
+    "especie": "Tortuga muerta por enmallamiento",
+    "autor": "NOAA Photo Library",
+    "licencia": "Dominio público",
+    "fecha": "Publicada en 2004",
+    "grupo": "tortuga",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Sea_turtle_entangled_in_net.jpg",
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Sea_turtle_entangled_in_net.jpg",
+    "local": "data/fotos/tortuga.jpg"
+  }
+]
