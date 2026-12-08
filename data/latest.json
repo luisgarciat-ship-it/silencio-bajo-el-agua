@@ -1,43 +1,38 @@
 {
   "schema": 2,
-  "compiled": "2026-12-07",
+  "compiled": "2026-12-08",
   "checked": {
     "coral": {
-      "date": "2026-12-07",
-      "status": "seed",
-      "message": "Serie histórica ampliada con registros publicados; sincronización del servidor pendiente."
+      "date": "2026-12-08",
+      "status": "ok"
     },
     "atun": {
-      "date": "2026-12-07",
-      "status": "seed"
+      "date": "2026-12-08",
+      "status": "ok"
     },
     "ballena": {
-      "date": "2026-12-07",
-      "status": "seed",
-      "message": "Registro reciente incorporado; consulta externa pendiente."
+      "date": "2026-12-08",
+      "status": "ok"
     },
     "delfin": {
-      "date": "2026-12-07",
-      "status": "seed",
-      "message": "Registro reciente incorporado; consulta externa pendiente."
+      "date": "2026-12-08",
+      "status": "ok"
     },
     "calamar": {
-      "date": "2026-12-07",
-      "status": "seed"
+      "date": "2026-12-08",
+      "status": "ok"
     },
     "tiburon": {
       "date": "2026-12-07",
       "status": "manual"
     },
     "anchoveta": {
-      "date": "2026-12-07",
-      "status": "seed",
-      "message": "Serie histórica ampliada con registros publicados; sincronización del servidor pendiente."
+      "date": "2026-12-08",
+      "status": "ok"
     },
     "krill": {
-      "date": "2026-12-07",
-      "status": "seed",
-      "message": "Serie histórica ampliada con registros publicados; sincronización del servidor pendiente."
+      "date": "2026-12-08",
+      "status": "ok"
     },
     "tortuga": {
       "date": "2026-12-07",
@@ -127,18 +122,18 @@
       },
       "records": [
         {
-          "name": "Calamar gigante · Dosidicus gigas",
+          "name": "calamar",
           "region": "Pacífico sudoriental",
           "value": 1303624,
           "unit": "t",
           "period": "2025",
-          "source": "SPRFMO · SC14-SQ01 rev1",
-          "url": "https://www.sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf",
-          "metric": "Captura reportada anual",
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf",
+          "metric": "Captura anual de calamar gigante",
           "lon": -91,
           "lat": -23,
           "days": 365,
-          "detail": "Tabla 1, revisión 2026. Incluye datos reportados al organismo; no representa todos los calamares del planeta.",
+          "detail": "Totales reportados; incluye revisión de Perú. No todos los calamares del mundo.",
           "area": 87
         }
       ]
@@ -150,11 +145,11 @@
         "value": 1085,
         "unit": "individuos",
         "period": "2024",
-        "source": "IWC · tabla de capturas 2024, suma de filas",
-        "url": "https://iwc.int/management-and-conservation/whaling/total-catches-old",
+        "source": "Rocha et al. / IWC · OWID, CC BY",
+        "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false",
         "metric": "Captura anual por caza ballenera",
         "detail": "Antes de 1990 principalmente caza industrial; cobertura posterior cambia. No incluye toda mortalidad. Años faltantes no interpolados.",
-        "days": 365
+        "days": 366
       },
       "records": [
         {
@@ -271,7 +266,7 @@
         "value": 942,
         "unit": "individuos",
         "period": "2025",
-        "source": "CIAT / AIDCP-54-01 (2026), tabla 3",
+        "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
         "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf",
         "metric": "Mortalidad incidental anual estimada",
         "detail": "Solo pesquería monitoreada; estimaciones y cobertura cambian con el tiempo.",
@@ -400,11 +395,11 @@
         {
           "name": "Anchoveta · consumo industrial",
           "region": "Perú",
-          "value": 4613700,
+          "value": 4613702,
           "unit": "t",
           "period": "2025",
-          "source": "BCRP · PM05116AA, actualización 20-11-2026",
-          "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/annual/results/PM05116AA/html",
+          "source": "BCRP · PM05116AA",
+          "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PM05116AA/json/2005/2026",
           "metric": "Extracción para consumo industrial",
           "detail": "Serie nacional para consumo industrial; no se combina con desembarques totales ni con el total mundial.",
           "days": 365
@@ -426,15 +421,16 @@
     "krill": {
       "records": [
         {
-          "name": "Kril antártico",
+          "name": "krill",
           "metric": "Captura por temporada",
           "unit": "t",
           "region": "Antártico · subáreas 48.1–48.3",
-          "source": "CCAMLR · informe 2025 (2 marzo 2026), tabla 3",
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
           "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html",
           "period": "2025",
           "value": 624918,
-          "detail": "Temporada termina 30 noviembre; captura, no población. 2013 y 2021–2022: informes previos CCAMLR."
+          "detail": "Temporadas 2000–2025, subáreas 48.1–48.3; captura reportada, no abundancia. Tabla 3 del informe 2024 para 2000–2024; 2025 conservado del informe 2025.",
+          "days": 365
         }
       ],
       "global": null
@@ -544,7 +540,7 @@
       "unit": "t",
       "region": "Pacífico sudoriental",
       "source": "SPRFMO · SC14-SQ01 rev1 (2026)",
-      "url": "https://www.sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf",
+      "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf",
       "values": {
         "2000": 70763,
         "2001": 153038,
@@ -574,7 +570,112 @@
         "2025": 1303624
       },
       "detail": "Totales reportados; incluye revisión de Perú. No todos los calamares del mundo.",
-      "overrides": {}
+      "overrides": {
+        "2000": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2001": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2002": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2003": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2004": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2005": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2006": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2007": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2008": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2009": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2010": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2011": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2012": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2013": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2014": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2015": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2016": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2017": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2018": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2019": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2020": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2021": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2022": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2023": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2024": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        },
+        "2025": {
+          "source": "SPRFMO · tabla anual de calamar gigante",
+          "url": "https://sprfmo.int/assets/Meetings/02-SC/14th-SC-2026/Squid-SQ/SC14-SQ01_rev1-Catch-and-Effort-History-of-Jumbo-Flying-Squid.pdf"
+        }
+      }
     },
     "ballena": {
       "label": "Captura anual por caza ballenera",
@@ -595,10 +696,10 @@
         "1935": 39383,
         "1936": 49729,
         "1937": 63958,
-        "1938": 48795,
+        "1938": 48794,
         "1939": 41364,
         "1955": 62235,
-        "1956": 59914,
+        "1956": 60014,
         "1957": 67956,
         "1958": 71228,
         "1959": 75591,
@@ -627,36 +728,589 @@
         "1982": 12536,
         "1983": 11193,
         "1984": 8669,
-        "1985": 7937,
-        "1986": 6361,
-        "1987": 1554,
-        "1988": 348,
-        "1989": 417,
-        "1998": 1114,
-        "1999": 1130,
-        "2000": 1350,
-        "2001": 1520,
-        "2002": 1674,
-        "2003": 1775,
-        "2004": 1692,
-        "2005": 2314,
-        "2006": 1855,
-        "2007": 1953,
-        "2008": 1940,
-        "2009": 1871,
-        "2010": 1545,
-        "2011": 1539,
-        "2012": 1328,
-        "2013": 1641,
-        "2014": 1461,
-        "2015": 1715,
-        "2024": 1085
+        "1985": 4969,
+        "1986": 6727,
+        "1987": 1856,
+        "1988": 669,
+        "1989": 718,
+        "1998": 1516,
+        "1999": 1508,
+        "2000": 1360,
+        "2001": 1555,
+        "2002": 1702,
+        "2003": 1793,
+        "2004": 1706,
+        "2005": 2319,
+        "2006": 1859,
+        "2007": 1996,
+        "2008": 1974,
+        "2009": 1877,
+        "2010": 1567,
+        "2011": 1555,
+        "2012": 1331,
+        "2013": 1658,
+        "2014": 1492,
+        "2015": 1722,
+        "2024": 1085,
+        "1900": 1651,
+        "1901": 2251,
+        "1902": 2951,
+        "1903": 3437,
+        "1904": 4549,
+        "1905": 4821,
+        "1906": 4621,
+        "1907": 6946,
+        "1908": 9038,
+        "1909": 11837,
+        "1910": 17204,
+        "1911": 22388,
+        "1912": 25136,
+        "1913": 25276,
+        "1914": 24336,
+        "1915": 20580,
+        "1916": 12550,
+        "1917": 8818,
+        "1918": 10285,
+        "1919": 10984,
+        "1920": 14416,
+        "1921": 10892,
+        "1922": 17735,
+        "1923": 16431,
+        "1924": 20420,
+        "1925": 27393,
+        "1940": 22413,
+        "1941": 11049,
+        "1942": 10021,
+        "1943": 11078,
+        "1944": 9364,
+        "1945": 18743,
+        "1946": 33696,
+        "1947": 43945,
+        "1948": 47423,
+        "1949": 49252,
+        "1950": 49692,
+        "1951": 62913,
+        "1952": 49363,
+        "1953": 52138,
+        "1954": 62652,
+        "1990": 663,
+        "1991": 645,
+        "1992": 625,
+        "1993": 750,
+        "1994": 880,
+        "1995": 1119,
+        "1996": 1211,
+        "1997": 1383,
+        "2016": 1500,
+        "2017": 1407,
+        "2018": 1573,
+        "2019": 1152,
+        "2020": 1225,
+        "2021": 1316,
+        "2022": 1372,
+        "2023": 1220
       },
       "detail": "Antes de 1990 principalmente caza industrial; cobertura posterior cambia. No incluye toda mortalidad. Años faltantes no interpolados.",
       "overrides": {
         "2024": {
-          "url": "https://iwc.int/management-and-conservation/whaling/total-catches-old",
-          "source": "IWC · tabla de capturas 2024, suma de filas"
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1900": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1901": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1902": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1903": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1904": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1905": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1906": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1907": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1908": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1909": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1910": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1911": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1912": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1913": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1914": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1915": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1916": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1917": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1918": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1919": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1920": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1921": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1922": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1923": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1924": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1925": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1926": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1927": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1928": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1929": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1930": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1931": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1932": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1933": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1934": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1935": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1936": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1937": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1938": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1939": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1940": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1941": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1942": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1943": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1944": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1945": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1946": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1947": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1948": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1949": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1950": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1951": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1952": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1953": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1954": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1955": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1956": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1957": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1958": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1959": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1960": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1961": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1962": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1963": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1964": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1965": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1966": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1967": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1968": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1969": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1970": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1971": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1972": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1973": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1974": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1975": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1976": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1977": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1978": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1979": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1980": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1981": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1982": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1983": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1984": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1985": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1986": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1987": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1988": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1989": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1990": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1991": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1992": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1993": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1994": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1995": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1996": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1997": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1998": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "1999": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2000": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2001": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2002": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2003": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2004": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2005": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2006": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2007": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2008": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2009": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2010": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2011": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2012": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2013": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2014": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2015": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2016": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2017": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2018": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2019": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2020": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2021": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2022": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
+        },
+        "2023": {
+          "source": "Rocha et al. / IWC · OWID, CC BY",
+          "url": "https://ourworldindata.org/grapher/whale-catch.csv?v=1&csvType=full&useColumnShortNames=false"
         }
       }
     },
@@ -716,7 +1370,196 @@
         "2025": 942
       },
       "detail": "Solo pesquería monitoreada; estimaciones y cobertura cambian con el tiempo.",
-      "overrides": {}
+      "overrides": {
+        "1979": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "1980": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "1981": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "1982": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "1983": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "1984": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "1985": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "1986": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "1987": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "1988": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "1989": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "1990": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "1991": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "1992": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "1993": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "1994": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "1995": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "1996": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "1997": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "1998": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "1999": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2000": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2001": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2002": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2003": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2004": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2005": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2006": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2007": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2008": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2009": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2010": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2011": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2012": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2013": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2014": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2015": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2016": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2017": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2018": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2019": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2020": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2021": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2022": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2023": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2024": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        },
+        "2025": {
+          "source": "CIAT/AIDCP · tabla 3, mortalidad incidental",
+          "url": "https://www.iattc.org/GetAttachment/ea519ad7-bd1e-4e07-a556-88eeeda13012/AIDCP-54-01_Report-on-International-Dolphin-Conservation-Program-EN.pdf"
+        }
+      }
     },
     "coral": {
       "label": "Arrecifes bajo alerta térmica el 6 de diciembre",
@@ -725,30 +1568,30 @@
       "source": "NOAA Coral Reef Watch · BSE diario ≥ alerta 1",
       "url": "https://www.coralreefwatch.noaa.gov/data_current/5km/v3.1_op/daily/txt/5km-v3.1_stats-alert01_baa5_dailyupdate.txt",
       "values": {
-        "1985": 0,
+        "1985": 0.0,
         "1986": 0.126,
         "1987": 0.086,
-        "1988": 0,
-        "1989": 0,
+        "1988": 0.0,
+        "1989": 0.0,
         "1990": 0.068,
         "1991": 0.004,
-        "1992": 0,
-        "1993": 0,
+        "1992": 0.0,
+        "1993": 0.0,
         "1994": 0.044,
-        "1995": 0,
-        "1996": 0,
+        "1995": 0.0,
+        "1996": 0.0,
         "1997": 0.026,
-        "1998": 0,
+        "1998": 0.0,
         "1999": 0.026,
-        "2000": 0,
-        "2001": 0,
+        "2000": 0.0,
+        "2001": 0.0,
         "2002": 0.073,
         "2003": 0.009,
         "2004": 0.158,
-        "2005": 0,
+        "2005": 0.0,
         "2006": 0.022,
-        "2007": 0,
-        "2008": 0,
+        "2007": 0.0,
+        "2008": 0.0,
         "2009": 0.053,
         "2010": 1.683,
         "2011": 0.013,
@@ -970,104 +1813,108 @@
       "detail": "Temporadas 2000–2025, subáreas 48.1–48.3; captura reportada, no abundancia. Tabla 3 del informe 2024 para 2000–2024; 2025 conservado del informe 2025.",
       "overrides": {
         "2000": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2001": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2002": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2003": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2004": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2005": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2006": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2007": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2008": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2009": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2010": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2011": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2012": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2013": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2014": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2015": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2016": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2017": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2018": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2019": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2020": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2021": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2022": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2023": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         },
         "2024": {
-          "source": "CCAMLR · informe 2024, tabla 3",
-          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2024.pdf#page=10"
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
+        },
+        "2025": {
+          "source": "CCAMLR · informe 2025, tabla de captura por temporada",
+          "url": "https://fishdocs.ccamlr.org/FishRep_48_KRI_2025.html"
         }
       }
     },
@@ -1084,5 +1931,34 @@
       "detail": "Indicador reproductivo, no mortalidad. FWC informa más de 50.000 nidos en 2025; valor mínimo redondeado. No extrapolar al mundo.",
       "overrides": {}
     }
+  },
+  "industrial_anchoveta": {
+    "region": "Perú",
+    "unit": "t",
+    "metric": "Consumo industrial, serie independiente",
+    "values": {
+      "2005": 8628396,
+      "2006": 5891838,
+      "2007": 6084713,
+      "2008": 6159387,
+      "2009": 5828636,
+      "2010": 3330413,
+      "2011": 7000093,
+      "2012": 3693871,
+      "2013": 4754118,
+      "2014": 2255453,
+      "2015": 3616482,
+      "2016": 2732734,
+      "2017": 3165490,
+      "2018": 6072888,
+      "2019": 3381437,
+      "2020": 4320756,
+      "2021": 5170189,
+      "2022": 4040661,
+      "2023": 1980820,
+      "2024": 4627198,
+      "2025": 4613702
+    },
+    "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PM05116AA/json/2005/2026"
   }
 }
