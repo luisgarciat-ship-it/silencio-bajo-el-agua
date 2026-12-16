@@ -1,25 +1,25 @@
 window.SILENCIO_DATA={
   "schema": 2,
-  "compiled": "2026-12-15",
+  "compiled": "2026-12-16",
   "checked": {
     "coral": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "status": "ok"
     },
     "atun": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "status": "ok"
     },
     "ballena": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "status": "ok"
     },
     "delfin": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "status": "ok"
     },
     "calamar": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "status": "ok"
     },
     "tiburon": {
@@ -27,11 +27,11 @@ window.SILENCIO_DATA={
       "status": "manual"
     },
     "anchoveta": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "status": "ok"
     },
     "krill": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "status": "ok"
     },
     "tortuga": {
