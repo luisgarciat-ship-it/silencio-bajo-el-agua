@@ -1,39 +1,37 @@
 {
   "schema": 2,
-  "compiled": "2026-12-25",
+  "compiled": "2026-12-26",
   "checked": {
     "coral": {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "status": "ok"
     },
     "atun": {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "status": "ok"
     },
     "ballena": {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "status": "ok"
     },
     "delfin": {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "status": "ok"
     },
     "calamar": {
-      "date": "2026-12-25",
-      "status": "error",
-      "message": "No validated report; retained last available data"
+      "date": "2026-12-26",
+      "status": "ok"
     },
     "tiburon": {
       "date": "2026-12-07",
       "status": "manual"
     },
     "anchoveta": {
-      "date": "2026-12-25",
-      "status": "error",
-      "message": "Expecting value: line 1 column 1 (char 0)"
+      "date": "2026-12-26",
+      "status": "ok"
     },
     "krill": {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "status": "ok"
     },
     "tortuga": {
@@ -296,42 +294,42 @@
       "global": {
         "name": "Arrecifes coralinos",
         "region": "Mundial",
-        "value": 6.918,
+        "value": 7.521,
         "unit": "%",
-        "period": "2026-12-23",
+        "period": "2026-12-24",
         "source": "NOAA Coral Reef Watch · BSE ≥ alerta 1",
         "url": "https://www.coralreefwatch.noaa.gov/data_current/5km/v3.1_op/daily/txt/5km-v3.1_stats-alert01_baa5_dailyupdate.txt",
         "metric": "Píxeles con arrecife bajo estrés de blanqueamiento",
         "lon": null,
         "lat": null,
         "days": null,
-        "detail": "3,777 píxeles de 5 km con arrecifes bajo alerta; proporción del total de píxeles con arrecifes de la cuenca. No es mortalidad. Marcador de cuenca, no coordenada del arrecife.",
+        "detail": "4,106 píxeles de 5 km con arrecifes bajo alerta; proporción del total de píxeles con arrecifes de la cuenca. No es mortalidad. Marcador de cuenca, no coordenada del arrecife.",
         "area": null,
-        "pixels": 3777
+        "pixels": 4106
       },
       "records": [
         {
           "name": "Arrecifes coralinos",
           "region": "Pacífico tropical",
-          "value": 8.485,
+          "value": 9.23,
           "unit": "%",
-          "period": "2026-12-23",
+          "period": "2026-12-24",
           "source": "NOAA Coral Reef Watch · BSE ≥ alerta 1",
           "url": "https://www.coralreefwatch.noaa.gov/data_current/5km/v3.1_op/daily/txt/5km-v3.1_stats-alert01_baa5_dailyupdate.txt",
           "metric": "Píxeles con arrecife bajo estrés de blanqueamiento",
           "lon": -155,
           "lat": 5,
           "days": null,
-          "detail": "3,043 píxeles de 5 km con arrecifes bajo alerta; proporción del total de píxeles con arrecifes de la cuenca. No es mortalidad. Marcador de cuenca, no coordenada del arrecife.",
+          "detail": "3,310 píxeles de 5 km con arrecifes bajo alerta; proporción del total de píxeles con arrecifes de la cuenca. No es mortalidad. Marcador de cuenca, no coordenada del arrecife.",
           "area": null,
-          "pixels": 3043
+          "pixels": 3310
         },
         {
           "name": "Arrecifes coralinos",
           "region": "Atlántico tropical",
           "value": 0.164,
           "unit": "%",
-          "period": "2026-12-23",
+          "period": "2026-12-24",
           "source": "NOAA Coral Reef Watch · BSE ≥ alerta 1",
           "url": "https://www.coralreefwatch.noaa.gov/data_current/5km/v3.1_op/daily/txt/5km-v3.1_stats-alert01_baa5_dailyupdate.txt",
           "metric": "Píxeles con arrecife bajo estrés de blanqueamiento",
@@ -345,18 +343,18 @@
         {
           "name": "Arrecifes coralinos",
           "region": "Índico tropical",
-          "value": 6.002,
+          "value": 6.517,
           "unit": "%",
-          "period": "2026-12-23",
+          "period": "2026-12-24",
           "source": "NOAA Coral Reef Watch · BSE ≥ alerta 1",
           "url": "https://www.coralreefwatch.noaa.gov/data_current/5km/v3.1_op/daily/txt/5km-v3.1_stats-alert01_baa5_dailyupdate.txt",
           "metric": "Píxeles con arrecife bajo estrés de blanqueamiento",
           "lon": 73,
           "lat": -9,
           "days": null,
-          "detail": "723 píxeles de 5 km con arrecifes bajo alerta; proporción del total de píxeles con arrecifes de la cuenca. No es mortalidad. Marcador de cuenca, no coordenada del arrecife.",
+          "detail": "785 píxeles de 5 km con arrecifes bajo alerta; proporción del total de píxeles con arrecifes de la cuenca. No es mortalidad. Marcador de cuenca, no coordenada del arrecife.",
           "area": null,
-          "pixels": 723
+          "pixels": 785
         }
       ],
       "grid": null,
